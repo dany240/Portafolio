@@ -1,6 +1,6 @@
 ---
 import Modal from "../components/modal.astro";
-import TARJETAP from "../assets/tarjeta_profesional.pdf"
+import TARJETAP from "../assets/pdf_propios/tarjeta_profesional.pdf"
 ---
 
 <Modal id="dialog" open="Open modal">
