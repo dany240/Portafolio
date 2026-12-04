@@ -1,0 +1,42 @@
+---
+
+const {id,container_styles} = Astro.props;
+
+---
+
+<style  >
+  dialog {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  width: 80dvw;
+  height: 90dvh;
+
+  transform: translate(-50%, -50%);
+}
+dialog::backdrop {
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  background: rgba(255, 0, 0, 0.1);
+}
+</style>
+
+<dialog id=`${id}`>
+  <form method="dialog">
+      <button slot="close">X</button>
+  </form>
+  <slot name="content" />
+</dialog>
+
+ 
+<div onclick={`window.${id}.showModal()`} class={container_styles}> 
+
+<slot name="start"/>
+
+</div>
+
+    
+ 

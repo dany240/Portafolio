@@ -1,0 +1,52 @@
+---
+const {Href,id} = Astro.props
+ ---
+
+<div id={id} class="links"   >
+    <slot></slot>
+</div>
+
+ <script define:vars={{Href,id}}>
+
+    function LINKTO(URL_p){
+
+     var link = document.createElement("a");
+        link.setAttribute("visible","false");
+        link.setAttribute("target","_blank");
+        link.setAttribute("href",URL_p);
+        link.click();
+}
+
+function ValidateUrl(){
+
+    const URL_p= Href; 
+     if(! URL_p.includes("./")){
+        LINKTO(URL_p);
+        return;
+    }
+    
+    const xhr = new XMLHttpRequest();
+
+
+    xhr.responseType="arraybuffer";
+    xhr.onload = function (ev){
+       if(  xhr.status !== 200){
+        alert("Error: Documento no encontrado")
+        return;
+       }
+        var blob = new Blob([xhr.response]);
+        var url = URL.createObjectURL(blob)
+        console.log(url);
+        LINKTO(url);
+    }
+    xhr.onerror=function(e){
+        console.info("end error")
+        alert(xhr.response)
+    }
+    xhr.open("GET",URL_p);
+    xhr.send();
+    }
+ 
+
+document.getElementById(id).addEventListener("click",ValidateUrl)
+</script>

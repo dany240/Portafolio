@@ -1,7 +1,7 @@
 ---
 
 Nombre: "Proyecto para traduccion en vivo de personas sordas" 
-Url: ""
+Url: "http://localhost:8080"
 Tecnologias: ["python"]
 Icon: "python.png" 
 ---

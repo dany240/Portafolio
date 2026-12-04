@@ -1,10 +1,104 @@
 ---
+import Layout from "../layouts/Layout.astro";
+import Perfil from "../assets/images/perfil.jpg";
+import TARJETAP from "../assets/pdf_propios/tarjeta_profesional.pdf"
+---
 
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+<style>
+    .PERFIL {
+        border: 1px black solid;
+        border-radius: 60%;
+        width: 30dvw;
+        height: 40dvh;
 
- ---
+    }
 
+    h2 {
+        text-align: center;
+        padding-bottom: 12px;
+        font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+            "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        font-size:  3rem;
+    }
+    section {
+        display: flex;
+        align-items: center;
+        margin-bottom: 5vh;
+        border: 0.1px black;
+        border-radius: 5.2vh;
+        box-sizing: border-box;
+        /*box-shadow:  rgb(80, 108, 180)  6px 6px 6px;*/
+        box-shadow: 1px 1px  gray;
+         
+    }
+    section:hover {
+  box-shadow:  3px 3px rgb(111, 111, 205),
+            1px 0 0.4em rgb(71, 206, 208);
+}
+
+      p {
+        padding-left: 5vw;
+        font-family: "Courier New", Courier, monospace;
+        font-size: 1.8rem;
+    }
+    main {
+        display: block;
+        padding: 5%;
+    }
+
+     @media (min-width: 64rem ) {
+        section {
+            margin-left: auto;
+            margin-right: auto;
+             width: 70%; 
+        }
+
+     
+    
+    }
+
+    @media (max-width: 48rem ) {
+        section {
+            display: block;
+            justify-items: center;
+        }
+        p{
+         font-size:  1.1rem;
+        }
+    .PERFIL {
+        width: 40dvw;
+        height: 40dvh;
+    }
+        
+    }
+   
+</style>
 <Layout>
- 	 
+    <main>
+        <article>
+                            <h2>Perfil Profesional</h2>
+
+            <section class="">
+                <img src={Perfil.src} class="PERFIL" alt="" srcset="" />
+                <p>
+                    Soy egresado de ingeniería de sistemas y programador junior
+                    en Golang y Java en proyectos : Backend usando marcos como
+                    Fiber , Spring Boot ; Frontend usando <a href="home">React</a> . Y con gran
+                    interés en el procesamiento de datos
+                </p>
+            </section>
+            <section>
+
+            </section>
+             <section>
+             <h2>Tarjeta Profesional</h2>
+                  <iframe src={TARJETAP} width="100%" height="500px">
+                    Tarjeta profesional no disponoible por  error de servidor 
+                </iframe>
+            
+        </section>
+        </article>
+        
+     
+    </main>
 </Layout>

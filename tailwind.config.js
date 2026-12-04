@@ -5,7 +5,8 @@ export default{
  content : ['./src/**/*.{astro}'],
  plugins:[],
  theme:{
-    extend:{}
+
  }
+ 
 
 }
