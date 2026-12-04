@@ -1,7 +1,7 @@
 ---
 
 Nombre: "Proyecto HTML 3 en rayas " 
-Url: "http://localhost:8080"
+Url: "https://github.com/dany240/Tetrix"
 Tecnologias: ["javascript"]
 Icon: "https://es.wikipedia.org/wiki/JavaScript#/media/Archivo:Unofficial_JavaScript_logo_2.svg"
 ---

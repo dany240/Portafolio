@@ -1,7 +1,7 @@
 ---
 
 Nombre: "Proyecto para traduccion en vivo de personas sordas" 
-Url: "http://localhost:8080"
+Url: "https://github.com/pruebasunillanosdaniel/Iglesia_sub"
 Tecnologias: ["python"]
 Icon: "python.png" 
 ---

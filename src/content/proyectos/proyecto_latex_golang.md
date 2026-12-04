@@ -1,7 +1,7 @@
 ---
 
 Nombre: "Libreria  Goolang -Latex" 
-Url: "http://localhost:8080"
+Url: "https://github.com/pruebasunillanosdaniel/Iglesia_sub"
 Tecnologias: ["golang","latex"]
 Icon: "golang.svg" 
 ---

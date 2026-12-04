@@ -1,7 +1,7 @@
 ---
 
 Nombre: "Pdf generador servicio" 
-Url: "http://localhost:8080"
+Url: "https://github.com/pruebasunillanosdaniel/pdf_server_spring"
 Tecnologias: ["java","spring"]
 Icon: "spring.png" 
 ---

@@ -1,7 +1,7 @@
 ---
 
-Nombre: "Proyecto para conexion con Telegram Api con php" 
-Url: "http://localhost:8080"
+Nombre: "Proyecto para conexion con Telegram Api con Goolang" 
+Url: "https://github.com/pruebasunillanosdaniel/Telegram_goolang"
 Tecnologias: ["php"]
 Icon: "php.svg" 
 ---
