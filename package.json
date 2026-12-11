@@ -6,7 +6,8 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build --outDir  /dist",
+    "build": "astro build --outDir  dist",
+    "build2": "astro build --outDir  /dist",
     "preview": "astro preview",
     "astro": "astro"
   },
