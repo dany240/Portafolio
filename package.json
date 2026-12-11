@@ -1,6 +1,6 @@
 {
   "name": "portafolio_astro",
-    "packageManager": "pnpm@9.15.0",
+    "packageManager": "pnpm@10.14.0",
 
   "type": "module",
   "version": "0.0.1",
