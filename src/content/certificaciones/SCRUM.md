@@ -1,6 +1,6 @@
 ---
 Nombre: "APLICACION DEL MARCO DE TRABAJO SCRUM PARA PROYECTOS DE DESARROLLO DE SOFTWAR "
-Url: "certificados/CERIFICADOS NODE JS MONGODB  .pdf/CERIFICADOS NODE JS MONGODB  -1.webp"
+Url: "/Portafolio/certificados/CERIFICADOS NODE JS MONGODB  .pdf/CERIFICADOS NODE JS MONGODB  -1.webp"
 Plataforma: "Sena"
 Tecnologias: ["Scrum"]
 ---
