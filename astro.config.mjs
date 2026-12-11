@@ -6,7 +6,7 @@ import basicSsl from '@vitejs/plugin-basic-ssl';
 // https://astro.build/config
 export default defineConfig({
     site: 'https://dany240.github.io',
-    base: 'Portafolio',
+    base: '/Portafolio',
 
     vite:{
         plugins:[tailwindcss(),basicSsl()],
